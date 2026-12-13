@@ -1,0 +1,17 @@
+{
+  "name": "omnely-marketplace",
+  "owner": {
+    "name": "Omnely",
+    "email": "support@omnely.com"
+  },
+  "metadata": {
+    "description": "Omnely AI image, video & audio plugins for Cursor and Grok Build"
+  },
+  "plugins": [
+    {
+      "name": "omnely",
+      "source": "plugins/omnely",
+      "description": "Generate and edit images, videos, voiceovers, and music across 40+ leading AI models inside Claude, Cursor, Codex, and OpenClaw via one OAuth MCP connector."
+    }
+  ]
+}

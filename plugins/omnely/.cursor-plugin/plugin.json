@@ -1,0 +1,31 @@
+{
+  "name": "omnely",
+  "displayName": "Omnely",
+  "version": "1.0.0",
+  "description": "Generate and edit images, videos, voiceovers, and music across 40+ leading AI models inside Claude, Cursor, Codex, and OpenClaw via one OAuth MCP connector.",
+  "author": {
+    "name": "Omnely",
+    "email": "support@omnely.com"
+  },
+  "homepage": "https://omnely.com",
+  "repository": "https://github.com/cvsablanca/omnely-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "omnely",
+    "mcp",
+    "ai-media",
+    "image-generation",
+    "video-generation",
+    "voice",
+    "music"
+  ],
+  "category": "creative",
+  "tags": [
+    "ai-video",
+    "ai-image",
+    "audio",
+    "creative",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

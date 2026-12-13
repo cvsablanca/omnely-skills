@@ -1,0 +1,29 @@
+{
+  "name": "omnely",
+  "displayName": "Omnely: AI Image, Video & Audio Studio",
+  "description": "All-in-one AI image, video, voice & music studio across 40+ models (Kling 4.0, Seedance 2.5, MAGI-2, Veo 3.1, Wan 4.0, Sora 2, Nano Banana 3, GPT Image 2.6, Seedream 5.5, Flux 2 Pro, ElevenLabs v4, Suno) via one OAuth MCP connector. After adding, open the plugin's Connectors tab and sign in to Omnely.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Omnely",
+    "email": "support@omnely.com",
+    "url": "https://omnely.com"
+  },
+  "homepage": "https://omnely.com",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://omnely.com/connect/mcp",
+  "supportUrl": "https://omnely.com/contact",
+  "privacyPolicyUrl": "https://omnely.com/privacy-policy",
+  "termsOfServiceUrl": "https://omnely.com/terms-of-service",
+  "repository": "https://github.com/cvsablanca/omnely-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "omnely",
+    "mcp",
+    "ai-video-generator",
+    "ai-image-generator",
+    "ugc-ads",
+    "voice-cloning",
+    "music-generation",
+    "consistent-characters"
+  ]
+}
